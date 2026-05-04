@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <script type='text/javascript' src='//pl27919896.effectivegatecpm.com/bf/b3/a4/123d0a7d499b8d52eb43ac29a6369905.js'></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>বাংলাদেশী ভাইরাল ভিডিও লিংক</title>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Hind Siliguri','Roboto','Arial',sans-serif;background:linear-gradient(135deg,#1e3c72,#2a5298);min-height:100vh;padding:20px;direction:ltr}
+    .video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;max-width:1400px;margin:0 auto}
+    .video-grid.blur{filter:blur(4px);transition:filter 0.3s}
+    .video-card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,0.1);transition:all .2s;cursor:pointer;position:relative}
+    .video-card:hover{transform:translateY(-4px);box-shadow:0 8px 16px rgba(0,0,0,0.15)}
+    .thumbnail{position:relative;width:100%;height:158px;overflow:hidden;background:#000}
+    .thumbnail img, .thumbnail .gif-player{width:100%;height:100%;object-fit:cover;transition:opacity .3s;image-rendering:optimizeQuality}
+    .play-button{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(255,255,255,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.3);transition:all .3s;z-index:2}
+    .play-button::after{content:'';width:0;height:0;border-left:18px solid #e74c3c;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:4px}
+    .video-card:hover .play-button{transform:translate(-50%,-50%) scale(1.1);background:white}
+    .duration{position:absolute;bottom:8px;right:8px;background:rgba(0,0,0,.8);color:white;padding:2px 4px;border-radius:4px;font-size:12px;font-weight:500}
+    .video-info{padding:12px}
+    .video-title{font-size:14px;font-weight:600;color:#0f0f0f;line-height:1.4;margin-bottom:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .channel-name{font-size:13px;color:#606060;margin-bottom:4px}
+    .video-meta{font-size:13px;color:#606060}
+    .video-card:nth-child(1) .video-title::before{content:"অনেকদিন পর মামাতো ভাই বাসায় আসছে তাই দুজনে মিলে খাট কাঁপালাম 🫣"}
+    .video-card:nth-child(1) .video-meta::before{content:"৫.২মি ভিউ • ১৫ মিনিট আগে"}
+    .video-card:nth-child(2) .video-title::before{content:"Young Wife Cheated on her Husband with a Delivery Guy🥵"}
+    .video-card:nth-child(3) .video-title::before{content:"POV: You’re in the perfect marriage, and your wife greets you from work like this,,,,😍"}
+    .video-card:nth-child(4) .video-title::before{content:"Stepsister was late for the gym. Only 15 minutes left for warm-up..."}
+    .video-card:nth-child(5)(previous) .video-title::before{content:"প্রথমবার রেকর্ড করে দিল টানা তিনবার চুষে খেলো বীর্য"}
+    .video-card:nth-child(6) .video-title::before{content:"This is what happens when you agree to have sex on the first date"}
+    .video-card:nth-child(7) .video-title::before{content:"She tried to trick her friend's dad and this is what happened...🇧🇦"}
+    .video-card:nth-child(8) .video-title::before{content:"Young Hotel Manager really didn't want to lose his job."}
+    .video-card .channel-name::before{content:"ভাইরাল ভিডিও বাংলাদেশ"}
+    .video-card:nth-child(2) .video-meta::before{content:"�стви:৪.১মি ভিউ • ১ মিনিট আগে"}
+    .video-card:nth-child(3) .video-meta::before{content:"২.৮মি ভিউ • ৩ ঘণ্টা আগে"}
+    .video-card:nth-child(4) .video-meta::before{content:"৯৮হা ভিউ • ১ দিন আগে"}
+    .video-card:nth-child(5) .video-meta::before{content:"১.৪লা ভিউ • ৩ দিন আগে"}
+    .video-card:nth-child(6) .video-meta::before{content:"৬৭হা ভিউ • ৫ ঘণ্টা আগে"}
+    .video-card:nth-child(7) .video-meta::before{content:"২.১লা ভিউ • ১ সপ্তাহ আগে"}
+    .video-card:nth-child(8) .video-meta::before{content:"১.৫মি ভিউ • ২ সপ্তাহ আগে"}
+    .video-card .duration::before{content:attr(data-duration)}
+    .card-loading{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center;z-index:10;display:none;backdrop-filter:blur(4px)}
+    .premium-loader{position:relative;width:80px;height:80px}
+    .premium-loader .play-icon{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:36px;height:36px;background:#e74c3c;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 0 20px rgba(231,76,60,.6)}
+    .premium-loader .play-icon::after{content:'';width:0;height:0;border-left:10px solid white;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+    .premium-loader .ring{position:absolute;top:0;left:0;width:100%;height:100%;border:4px solid transparent;border-top:4px solid #3498db;border-radius:50%;animation:spin 1.2s linear infinite}
+    .premium-loader .ring:nth-child(2){width:66px;height:66px;top:7px;left:7px;border-top-color:#2ecc71;animation:spin 1.5s linear infinite reverse}
+    .premium-loader .ring:nth-child(3){width:52px;height:52px;top:14px;left:14px;border-top-color:#f1c40f;animation:spin 1.8s linear infinite}
+    .premium-loader::before{content:'';position:absolute;top:50%;left:50%;width:100px;height:100px;background:radial-gradient(circle,rgba(52,152,219,.3) 0%,transparent 70%);border-radius:50%;transform:translate(-50%,-50%);animation:pulse 2s ease-in-out infinite;z-index:1}
+    @keyframes spin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+    @keyframes pulse{0%,100%{transform:translate(-50%,-50%) scale(1);opacity:.6}50%{transform:translate(-50%,-50%) scale(1.3);opacity:.2}}
+    .popup{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:90%;max-width:420px;background:white;border-radius:16px;padding:24px;box-shadow:0 10px 30px rgba(0,0,0,.3);text-align:center;z-index:9999;display:none}
+    .popup h3{font-size:19px;margin-bottom:12px;color:#1a1a1a}
+    .popup p{font-size:14px;color:#555;margin-bottom:20px;line-height:1.5}
+    .popup-buttons{display:flex;flex-direction:column;gap:10px}
+    .popup-btn{padding:12px 16px;border:none;border-radius:8px;font-weight:600;font-size:15px;cursor:pointer;transition:all .2s}
+    .btn-login{background:#2ecc71;color:white}
+    .btn-signup{background:#3498db;color:white}
+    .btn-noaccount{background:#e74c3c;color:white}
+    .popup-btn:hover{transform:translateY(-2px);box-shadow:0 4px 8px rgba(0,0,0,.2)}
+    .close-popup{position:absolute;top:12px;right:16px;background:none;border:none;font-size:22px;cursor:pointer;color:#999}
+    #container-6b71b1589fa3e7e3c07932e65dd1e369 {margin: 20px auto; max-width: 1400px; text-align: center;}
+  </style>
+</head>
+<body>
+
+<!-- নেটিভ ব্যানার এড -->
+<div id="container-6b71b1589fa3e7e3c07932e65dd1e369"></div>
+
+<div class="video-grid">
+
+  <!-- নতুন ভিডিও – সবার উপরে -->
+  <div class="video-card">
+    <div class="thumbnail" onclick="window.open('https://www.blogger.com/video.g?token=AD6v5dwOcgnGv8aT3bVrHsj85EETnyNlUZ1xGytJ29qd1Js4q5t__khU4SVIs7yrKpCBYLNWL_2rtXXDamZ41DvGLIfHEakeu6os232Gmmo85kxUy5o4tkOqSsYo_S-_VqMDjYoHjFY', '_blank')">
+      <img src="https://i.ibb.co.com/n8NJYbsx/Screenshot-2026-05-04-174512.png" alt="মামাতো ভাইয়ের সাথে">
+      <img class="gif-player" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9Jz_sSDFnXv4G5lR3L612bA-C3jXYHtzH3dwOzKA3Zw2y7a0GW1gWxbWDySpaehIpajiKhyphenhyphenruP1-3I0HHcbxfFFGdGhVFJhq8qtyQaQSSX-beIDoDyJiTtBEXfPEti4SVcZpYFUWjYomiVUQgeDx-gSGbB7htsuH_DWawZ_3cF6SNbAVErWOga1UyrmM/s533/1000003525.gif" style="display:none;">
+      <div class="play-button"></div>
+      <div class="duration" data-duration="12:34"></div>
+      <div class="card-loading"><div class="premium-loader"><div class="play-icon"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div></div></div>
+    </div>
+    <div class="video-info"><div class="video-title"></div><div class="channel-name"></div><div class="video-meta"></div></div>
+  </div>
+
+  <!-- পুরোনো প্রথম কার্ড (এখন ২য়) -->
+  <div class="video-card">
+    <div class="thumbnail" onclick="loadVideo(this)">
+      <img src="https://i.ibb.co.com/Vr3mbR8/Screenshot-2026-05-04-174538.png" alt="নতুন ভিডিও">
+      <img class="gif-player" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOSuPJ6C2s2SzPxQxNBnrxYSh5XqZ7hnTcac0IaBBp7i4vJBO9rs7AiVkptlq0gH5uILTDBwBJt5EIFsp0ULCkNamkU2Lw239oe8c788RTfqCaZTSZprjp56xzbr4_uZo8-JMOwZHG64o78PdDJxu4cEX2kV7kCAouKmXt6hIUVoYfWCmqAqBQnlmk2ao/s400/1000003299.gif" style="display:none;">
+      <div class="play-button"></div>
+      <div class="duration" data-duration="8:45"></div>
+      <div class="card-loading"><div class="premium-loader"><div class="play-icon"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div></div></div>
+    </div>
+    <div class="video-info"><div class="video-title"></div><div class="channel-name"></div><div class="video-meta"></div></div>
+  </div>
+
+  <!-- বাকি কার্ডগুলো -->
+  <div class="video-card">
+    <div class="thumbnail" onclick="loadVideo(this)">
+      <img src="https://i.ibb.co.com/BKyk86rT/Screenshot-2026-05-04-174607.png" alt="Thumbnail">
+      <img class="gif-player" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsr2lQc2GxQzBWCA7-ZYLed8RX7EcMGtKYWjA9pfeZ_GC2xvJ8dZUT76FBnSa3N6Bnb3Suw2KxsvoPfAcIoezkHYpWsZBoNILybKctQZkThgRkFFGC4ZqO_ebQ01r_OFi1M8jas7zoXscY7eONY5Nj2_aF5GpigjWekODC1ndW0Gzpov8WWvQZpdum5vo/s400/1000003300.gif" style="display:none;">
+      <div class="play-button"></div>
+      <div class="duration" data-duration="10:12"></div>
+      <div class="card-loading"><div class="premium-loader"><div class="play-icon"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div></div></div>
+    </div>
+    <div class="video-info"><div class="video-title"></div><div class="channel-name"></div><div class="video-meta"></div></div>
+  </div>
+
+  <div class="video-card">
+    <div class="thumbnail" onclick="loadVideo(this)">
+      <img src="https://i.ibb.co.com/PsygRgxn/Screenshot-2026-05-04-174905.png" alt="Thumbnail 1">
+      <img class="gif-player" src="https://blogger.blogspot.com/img/b/R29vZ2xl/AVvXsEieJeBEVzJFg3EHwcpRtbqDdZDF0Tv4rQBPqH2JKg-FvWyhnAWiRjegkmAVQPT7rZN2bftuDe3rl66PlApKbW-dRQtGwB4wk61MLESZOdSTEYThRLCTnSFgP8XOX8w2bfcNEqSEv596erwHhBqr6cVUxWcEqeTIY0g6j0zHmSvKRCyO1Mr26k0x8zoZiKY/s400/1000003301.gif" style="display:none;">
+      <div class="play-button"></div>
+      <div class="duration" data-duration="14:22"></div>
+      <div class="card-loading"><div class="premium-loader"><div class="play-icon"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div></div></div>
+    </div>
+    <div class="video-info"><div class="video-title"></div><div class="channel-name"></div><div class="video-meta"></div></div>
+  </div>
+
+  <!-- ৫ নাম্বার ভিডিও কার্ড -->
+  <div class="video-card">
+    <div class="thumbnail" onclick="loadVideo(this)">
+      <img src="https://i.ibb.co.com/cSD8wZQy/vvvvvvvv.jpg" alt="Thumbnail 3">
+      <img class="gif-player" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsr2lQc2GxQzBWCA7-ZYLed8RX7EcMGtKYWjA9pfeZ_GC2xvJ8dZUT76FBnSa3N6Bnb3Suw2KxsvoPfAcIoezkHYpWsZBoNILybKctQZkThgRkFFGC4ZqO_ebQ01r_OFi1M8jas7zoXscY7eONY5Nj2_aF5GpigjWekODC1ndW0Gzpov8WWvQZpdum5vo/s400/1000003300.gif" style="display:none;">
+      <div class="play-button"></div>
+      <div class="duration" data-duration="9:45"></div>
+      <div class="card-loading"><div class="premium-loader"><div class="play-icon"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div></div></div>
+    </div>
+    <div class="video-info"><div class="video-title"></div><div class="channel-name"></div><div class="video-meta"></div></div>
+  </div>
+
+  <div class="video-card">
+    <div class="thumbnail" onclick="loadVideo(this)">
+      <img src="https://i.ibb.co.com/G4111TSH/Screenshot-2026-05-04-175102.png" alt="Thumbnail 4">
+      <img class="gif-player" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4LyzhytNVq82XUz0b8qIL9-QfheEZV25QGeNOyCfNe1OxZL3K6n7gZagvvm9I-YT6VOnyPNAtfHxj26AzD2PApFnPUb8cBzmBrAadzSIG2Mr_7ntNLsEIEx2ZUQqDwcSY3pZsXe-cQ87FMoVgGDqCpSZF36sw5mD2jncG0KJ1QHGEGEURfn2dcnvQU0s/s400/1000003283.gif" style="display:none;">
+      <div class="play-button"></div>
+      <div class="duration" data-duration="11:18"></div>
+      <div class="card-loading"><div class="premium-loader"><div class="play-icon"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div></div></div>
+    </div>
+    <div class="video-info"><div class="video-title"></div><div class="channel-name"></div><div class="video-meta"></div></div>
+  </div>
+
+  <div class="video-card">
+    <div class="thumbnail" onclick="loadVideo(this)">
+      <img src="https://i.ibb.co.com/mCsq5VJL/Screenshot-2026-05-04-174753.png" alt="Thumbnail 5">
+      <img class="gif-player" src="https://blogger.blogspot.com/img/b/R29vZ2xl/AVvXsEi4LyzhytNVq82XUz0b8qIL9-QfheEZV25QGeNOyCfNe1OxZL3K6n7gZagvvm9I-YT6VOnyPNAtfHxj26AzD2PApFnPUb8cBzmBrAadzSIG2Mr_7ntNLsEIEx2ZUQqDwcSY3pZsXe-cQ87FMoVgGDqCpSZF36sw5mD2jncG0KJ1QHGEGEURfn2dcnvQU0s/s400/1000003283.gif" style="display:none;">
+      <div class="play-button"></div>
+      <div class="duration" data-duration="18:07"></div>
+      <div class="card-loading"><div class="premium-loader"><div class="play-icon"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div></div></div>
+    </div>
+    <div class="video-info"><div class="video-title"></div><div class="channel-name"></div><div class="video-meta"></div></div>
+  </div>
+
+  <div class="video-card">
+    <div class="thumbnail" onclick="loadVideo(this)">
+      <img src="https://i.ibb.co.com/8n6n11Dj/Screenshot-2026-05-04-174629.png" alt="Thumbnail 6">
+      <img class="gif-player" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4LyzhytNVq82XUz0b8qIL9-QfheEZV25QGeNOyCfNe1OxZL3K6n7gZagvvm9I-YT6VOnyPNAtfHxj26AzD2PApFnPUb8cBzmBrAadzSIG2Mr_7ntNLsEIEx2ZUQqDwcSY3pZsXe-cQ87FMoVgGDqCpSZF36sw5mD2jncG0KJ1QHGEGEURfn2dcnvQU0s/s400/1000003283.gif" style="display:none;">
+      <div class="play-button"></div>
+      <div class="duration" data-duration="7:59"></div>
+      <div class="card-loading"><div class="premium-loader"><div class="play-icon"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div></div></div>
+    </div>
+    <div class="video-info"><div class="video-title"></div><div class="channel-name"></div><div class="video-meta"></div></div>
+  </div>
+
+</div>
+
+<!-- পপআপ -->
+<div class="popup" id="popup">
+  <button class="close-popup" onclick="closePopup()">x</button>
+  <h3>You need an account to watch the video!!</h3>
+  <p>Videos cannot be viewed without an account on our platform. <strong></strong> <br>Please select one of the options below:</p>
+  <div class="popup-buttons">
+    <button class="popup-btn btn-login" onclick="goToLink()">Login</button>
+    <button class="popup-btn btn-signup" onclick="goToLink()">sign up</button>
+    <button class="popup-btn btn-noaccount" onclick="goToLink()">I don't want to make an account.</button>
+  </div>
+</div>
+
+<script async="async" data-cfasync="false" src="//pl27746380.effectivegatecpm.com/6b71b1589fa3e7e3c07932e65dd1e369/invoke.js"></script>
+<script>
+  const TARGET_LINK = "https://www.profitablecpmratenetwork.com/s5b4pher?key=6b71b1589fa3e7e3c07932e65dd1e369";
+  function loadVideo(t) {
+    const l = t.querySelector('.card-loading');
+    const i = t.querySelector('img:not(.gif-player)');
+    const g = t.querySelector('.gif-player');
+    const p = t.querySelector('.play-button');
+    l.style.display = 'flex';
+    i.style.display = 'none';
+    g.style.display = 'block';
+    p.style.display = 'none';
+    setTimeout(() => {
+      l.style.display = 'none';
+      g.style.display = 'none';
+      i.style.display = 'block';
+      document.getElementById('popup').style.display = 'block';
+      document.querySelector('.video-grid').classList.add('blur');
+    }, 10000); // 10 seconds
+  }
+  function closePopup() {
+    document.getElementById('popup').style.display = 'none';
+    document.querySelector('.video-grid').classList.remove('blur');
+    document.querySelectorAll('.thumbnail img:not(.gif-player)').forEach(e => e.style.display = 'block');
+    document.querySelectorAll('.thumbnail .gif-player').forEach(e => e.style.display = 'none');
+    document.querySelectorAll('.play-button').forEach(e => e.style.display = 'flex');
+  }
+  function goToLink() {
+    window.open(TARGET_LINK, '_blank');
+    closePopup();
+  }
+  window.onclick = e => {
+    if (e.target === document.getElementById('popup')) closePopup();
+  }
+</script>
+
+</body>
+</html>
